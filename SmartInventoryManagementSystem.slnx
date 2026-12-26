@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../SmartInventoryManagementSystem.Database/SmartInventoryManagementSystem.Database.csproj" />
+  <Project Path="../SmartInventoryManagementSystem.Domain/SmartInventoryManagementSystem.Domain.csproj" />
+  <Project Path="../SmartInventoryManagementSystem.Model/SmartInventoryManagementSystem.Model.csproj" Id="1faf882d-71b1-49bb-bd8d-9f7fbddee29f" />
+  <Project Path="../SmartInventoryManagementSystem.Web/SmartInventoryManagementSystem.Web.csproj" Id="460770ba-4602-49b8-8e5d-2d852074ac8a" />
+  <Project Path="SmartInventoryManagementSystem.Api/SmartInventoryManagementSystem.Api.csproj" />
+</Solution>
